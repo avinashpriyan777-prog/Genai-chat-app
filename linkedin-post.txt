@@ -1,0 +1,12 @@
+🚀 Milestone Unlocked: Completed Module 03 — LLM APIs & Application Development in my Codomax Generative AI Internship!
+
+I designed and deployed an end-to-end **AI Chat Application** powered by Python & LLM APIs with production-ready controls.
+
+What I implemented in Module 03:
+🔹 API Integration & Secret Hygiene: Connected Gemini & OpenAI APIs cleanly via environment variables (`.env`) with multi-provider abstraction.
+🔹 Conversation & Context Management: Managed `system`, `user`, and `assistant` message history with sliding-window turn limits to optimize token usage.
+🔹 Parameter Tuning & Structured Output: Added interactive controls for `temperature`, `top_p`, `max_output_tokens`, and strict JSON response mode.
+🔹 Reliability & Cost Control: Built exponential-backoff retries for transient API errors, real-time token/USD cost estimation, and a configurable session budget cap.
+🔹 Interactive Web UI: Built both a Python Streamlit app and a live web interface featuring custom instructions, chat history, and JSON export.
+
+#GenerativeAI #LLM #Python #Streamlit #APIs #AIChatbot #Codomax #AIInternship #BuildInPublic
